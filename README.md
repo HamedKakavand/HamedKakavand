@@ -17,6 +17,6 @@ I'm a Computer Engineer passionate about building modern and responsive web appl
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,npm" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
 
 </p>
