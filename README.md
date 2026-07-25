@@ -20,3 +20,13 @@ I'm a Computer Engineer passionate about building modern and responsive web appl
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
 
 </p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Engineering Graduate
+- 💻 Frontend Developer
+- 🌱 Currently learning JavaScript & React
+- 🚀 Building an E-Commerce Website
+- 📍 Tehran, Iran
