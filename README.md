@@ -10,3 +10,13 @@ I'm a Computer Engineer passionate about building modern and responsive web appl
 
 📫 Reach me:
 - Email: hkakavand92@gmail.com
+
+---
+
+## 🛠 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
+
+</p>
