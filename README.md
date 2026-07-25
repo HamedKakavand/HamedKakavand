@@ -2,14 +2,16 @@
 
 ### Frontend Developer
 
-I'm a Computer Engineer passionate about building modern and responsive web applications.
+
+I'm a Computer Engineering graduate passionate about building modern, responsive, and user-friendly web applications.
 
 🌱 Currently Learning **JavaScript & React**
 
-🚀 Working on **AG Online Store**
+🚀 Working on E-Commerce Platform
 
-📫 Reach me:
-- Email: hkakavand92@gmail.com
+📫 Reach me at:
+
+**Email:** hkakavand92@gmail.com
 
 ---
 
@@ -25,8 +27,8 @@ I'm a Computer Engineer passionate about building modern and responsive web appl
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Engineering Graduate
-- 💻 Frontend Developer
-- 🌱 Currently learning JavaScript & React
-- 🚀 Building an E-Commerce Website
+- 🎓 Bachelor's degree in Computer Engineering
+- 💻 Passionate about Frontend Development
+- 🌱 Currently learning JavaScript and React
+- 🚀 Building an E-Commerce Platform
 - 📍 Tehran, Iran
